@@ -1,0 +1,4 @@
+.continue/
+.vscode/
+pyproject.toml
+*__pycache__*
